@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — QChain Wallet</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #070b14; color: #e2e8f0; max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; line-height: 1.65; }
+    h1 { color: #22d3ee; margin-bottom: 4px; }
+    h2 { color: #a78bfa; margin-top: 28px; font-size: 1.15rem; }
+    .meta { color: #94a3b8; font-size: 0.9rem; margin-bottom: 24px; }
+    .card { background: #0b1224; border: 1px solid #1e293b; border-radius: 12px; padding: 18px 20px; margin-top: 16px; }
+    a { color: #38bdf8; }
+    code { color: #67e8f9; }
+  </style>
+</head>
+<body>
+  <h1>QChain Wallet — Privacy Policy</h1>
+  <div class="meta">Effective Date: December 26, 2026 · Package ID: com.qchain.wallet</div>
+
+  <div class="card">
+    <p><strong>Summary:</strong> QChain Wallet does not require an account and does not collect your name, email, phone number, or location. Your wallet keys and app data are stored on your device. To use the live QChain network, the app communicates with the QChain node at <code>https://qchain-node.onrender.com</code>, as described below.</p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+  <p>QChain Wallet does <strong>not</strong> ask you to register and does <strong>not</strong> collect personally identifiable information such as your name, email address, phone number, contacts, precise location, or advertising ID. The app contains no advertising or analytics SDKs.</p>
+
+  <h2>2. Data Stored on Your Device</h2>
+  <p>The app stores the following locally on your device using standard app storage:</p>
+  <ul>
+    <li>Your QChain wallet address, public key, and ML-DSA-65 private key</li>
+    <li>Your optional custom node URL, if you set one in Settings</li>
+    <li>Local fallback state (balances, mining streak, staking and swap history) used only when the live node cannot be reached</li>
+  </ul>
+  <p>Uninstalling the app removes this local data. Keep a backup of your private key: anyone who obtains it can control your wallet.</p>
+
+  <h2>3. Data Sent to the QChain Node</h2>
+  <p>By default, QChain Wallet connects over encrypted HTTPS to the QChain node at <code>https://qchain-node.onrender.com</code> (hosted on Render). If you enter a different node URL in Settings, the app connects to that node instead. Depending on the action, the app sends:</p>
+  <ul>
+    <li>Your wallet address, to load balances, transaction history, mining status, referral stats, staking positions, and swap balances, and to claim daily mining rewards, use the testnet faucet, or apply a referral code</li>
+    <li>Transaction details such as recipient address, amount, and memo when you send QCN</li>
+    <li>Your private key, when a new wallet is created by the node, when you import a private key, and when you send QCN, stake, or swap, because those transactions are signed by the node</li>
+  </ul>
+  <p>Like any web server, the node and its hosting provider may process technical information such as your IP address when handling these requests. Blockchain transactions and wallet addresses recorded on the QChain ledger are public and cannot be deleted.</p>
+
+  <h2>4. Sharing</h2>
+  <p>If you use Copy or Share for your address or referral link, that information is placed on your clipboard or passed to the app you choose. We do not sell your data.</p>
+
+  <h2>5. Children's Privacy</h2>
+  <p>QChain Wallet is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+
+  <h2>6. Changes</h2>
+  <p>We may update this Privacy Policy. The effective date above shows the latest revision.</p>
+
+  <h2>7. Contact</h2>
+  <p>Questions about this Privacy Policy: <a href="mailto:mf6515472763@gmail.com">mf6515472763@gmail.com</a></p>
+</body>
+</html>
